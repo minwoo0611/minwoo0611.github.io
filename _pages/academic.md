@@ -72,6 +72,17 @@ nav_order: 3
   <h2>Invited Talks</h2>
   <div class="teaching-list">
     <article class="teaching-entry">
+      <div class="teaching-date">Dec 2026</div>
+      <div>
+        <div class="teaching-type">Invited Talk</div>
+        <h3 class="teaching-title">Where am I</h3>
+        <div class="teaching-meta">RIME인의 밤, RIME Robotics Club, Sookmyung Women's University</div>
+        <ul class="teaching-details">
+          <li>Invitation coordinated by <a href="https://scholar.google.com/citations?user=SM7JFHsAAAAJ" target="_blank" rel="noopener noreferrer">Alex Junho Lee</a>.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="teaching-entry">
       <div class="teaching-date">Oct 15, 2026</div>
       <div>
         <div class="teaching-type">Invited Talk</div>
